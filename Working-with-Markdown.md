@@ -33,6 +33,8 @@ Use H2 through H5 for headings. H1 is used for the page title.
 Use * for bullets.
 Use 1. for all numbered lists. Generation will automatically generate the numbered list.
 
+### Frontmatter
+
 Every Markdown file must have frontmatter, at the beginning of every file. The following content is required:
 
 ```
@@ -55,6 +57,20 @@ You can also use the following fields as needed:
 | `description:` | Metadata description for the page for search engines. By default, search engines will pull the first X amount of words if a description is not included. |
 | `sidebar_label:` | Shorter name for the side nav for the page, if the title is very long this can help for viewing and formatting |
 | `hide_table_of_contents:` | Great option to use for a page without headings, like a table of features or landing for other content |
+
+### Admonitions
+
+These are panels including `note`, `tip`, `important`, `caution`, `warning`, and `contribution`. You can add general content, bold, italics, bullets, and code in these panels.
+
+Use the following code to use these options:
+
+```markdown title="Markdown Code"
+:::note
+
+This is a note
+
+:::
+```
 
 # Sidebar Navigation
 
