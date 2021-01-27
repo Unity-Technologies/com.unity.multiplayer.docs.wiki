@@ -27,13 +27,13 @@ Learn more about the doc site structure:
 
 See [template.md](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/docs/template.md) for example Markdown, conventions, and more! You can view how this page looks when building locally at localhost:3000/docs/template/
 
-## Formatting Markdown
+# Formatting Markdown
 
 Use H2 through H5 for headings. H1 is used for the page title.
 Use * for bullets.
 Use 1. for all numbered lists. Generation will automatically generate the numbered list.
 
-### Frontmatter
+## Frontmatter
 
 Every Markdown file must have frontmatter, at the beginning of every file. The following content is required:
 
@@ -58,7 +58,7 @@ You can also use the following fields as needed:
 | `sidebar_label:` | Shorter name for the side nav for the page, if the title is very long this can help for viewing and formatting |
 | `hide_table_of_contents:` | Great option to use for a page without headings, like a table of features or landing for other content |
 
-### Admonitions
+## Admonitions
 
 These are panels including `note`, `tip`, `important`, `caution`, `warning`, and `contribution`. You can add general content, bold, italics, bullets, and code in these panels.
 
@@ -72,7 +72,20 @@ This is a note
 :::
 ```
 
-# Sidebar Navigation
+## Images
+
+If you need to add images to pages, save files as the following:
+
+* Save files in .png format with a clear name. Do not make names extremely long!
+* Make sure the images look good on light and dark themes. 
+* Save image files to the `/static/imgs` directory in the repo. If you save an image in different languages, make sure to add the 2 letter code for the language in the file name. For example -es.png for Spanish.
+* All images are linked from the `/img` folder. You do not need to include static in the link.
+
+```
+![Alternate text](/img/filename.png)
+```
+
+# Adding to Sidebar Navigation
 
 This can be a bit complicated. The Unity tech writing team can help! We can add new content to the navigation through your PRs, asking you for information and recommendations as needed.
 
