@@ -16,7 +16,6 @@ Learn more about the doc site structure:
 
 * All Markdown (.md) files are saved in _/docs_. Content files may be saved to specific folders per group, feature, etc.
 * All images files (.png) are saved in _/static/img_ and included in markdown using this format: `![alt text](/img/filename.png)`
-* 
 
 # Creating Markdown Files
 
