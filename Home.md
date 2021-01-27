@@ -10,6 +10,8 @@ Join the [MLAPI Discord](http://discord.mlapi.network/) and post in the **Docume
 
 # Contributing to Docs
 
+![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-prereqs.jpg)
+
 ### Clone the repo
 
 1. Fork and clone the repo using Git, GitHub Desktop, or other method.
@@ -26,6 +28,8 @@ Edit existing markdown files or create new files for content:
 * Static downloadable files such as scripts can be saved in /static
 
 See [Working with Markdown](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Working-with-Markdown) to learn more about creating files, using Markdown formats, adding images, adding navigation, and more. 
+
+![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-contribute.jpg)
 
 ### Submit PR
 
