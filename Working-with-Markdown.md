@@ -58,6 +58,44 @@ You can also use the following fields as needed:
 | `sidebar_label:` | Shorter name for the side nav for the page, if the title is very long this can help for viewing and formatting |
 | `hide_table_of_contents:` | Great option to use for a page without headings, like a table of features or landing for other content |
 
+## Lists
+
+For numbered lists, always start with `1.`. The generator will automatically number the list correctly when building the site:
+
+Example ordered list:
+
+```
+1. First ordered list item
+1. Another item
+   - Unordered sub-list.
+1. Actual numbers don't matter, just that it's a number
+   1. Ordered sub-list
+1. And another item.
+```
+
+For bulleted lists, use asterisks `*`.
+
+## Link Formats
+
+See the following example code for Markdown links. When linking to Markdown files, use absolute links to the markdown file name.
+
+```
+[I'm an inline-style link](https://www.google.com/)
+See [Page Name](filename.md) to link to Markdown site pages.
+```
+
+## Code Samples
+
+You can include inline commands and code using single ticks:
+
+```
+Use the `npm update` command to check and update packages for Docusaurus.
+```
+
+To add code sample blocks, use three ticks and the programming language. Optionally, you can add a title="name" to describe the example.
+
+You can also embed code samples for a file in a public GitHub repo. Use `reference` in the code block with a link to the file. The code sample is embedded using the language with a link to the original file. For example with a JavaScript file: ```js reference. You can use a link to a file embedding the entire file, or embed a range of code lines using `#L` and a line range at the end of the link, such as `#L105-108`.
+
 ## Admonitions
 
 These are panels including `note`, `tip`, `important`, `caution`, `warning`, and `contribution`. You can add general content, bold, italics, bullets, and code in these panels.
@@ -78,11 +116,27 @@ If you need to add images to pages, save files as the following:
 
 * Save files in .png format with a clear name. Do not make names extremely long!
 * Make sure the images look good on light and dark themes. 
-* Save image files to the `/static/imgs` directory in the repo. If you save an image in different languages, make sure to add the 2 letter code for the language in the file name. For example -es.png for Spanish.
-* All images are linked from the `/img` folder. You do not need to include static in the link.
+* Save image files to the _/static/imgs_ directory in the repo. If you save an image in different languages, make sure to add the 2 letter code for the language in the file name. For example -es.png for Spanish.
+* All images are linked from the _/img_ folder. You do not need to include static in the link.
 
 ```
 ![Alternate text](/img/filename.png)
+```
+
+## Mermaid Charts
+
+Mermaid provides sequence diagrams, charts, and more. Use these charts to detail processes, workflows, inheritance, and more. See the [Mermaid guide](https://mermaid-js.github.io/mermaid/#/) for specifics and examples, and use the [live editor](https://mermaid-js.github.io/mermaid-live-editor/) to generate code.
+
+See the following example code for adding Mermaid charts. You need to include the import line once per page.
+
+```
+<Mermaid chart={`
+    graph LR;
+        A-->B;
+        B-->C;
+        B-->D[Example Label];
+`}/>
+import Mermaid from '@theme/Mermaid';
 ```
 
 # Adding to Sidebar Navigation
