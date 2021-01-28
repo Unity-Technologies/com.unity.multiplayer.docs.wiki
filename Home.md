@@ -2,42 +2,20 @@ Welcome to the Multiplayer Technology Contributor Guide!
 
 This repository provides documentation source code, including guides, glossary, tutorials, code samples, and more. Content is Open Source, allowing you to contribute documentation, FAQs, and tutorials with Unity writers and developers. The contribution wiki will expand as we grow!
 
-# Contacting Unity Docs
+## Contacting Unity Docs
 
 Join the [MLAPI Discord](http://discord.mlapi.network/) and post in the **Documentation** channel. We can answer questions, review content, and help with [requests for documentation (RFD)](https://github.com/Unity-Technologies/com.unity.multiplayer.rfds).
 
 **Have feedback on a page?** Enter an issue through GitHub or from webpages (located at the bottom of each page).
 
-# Contributing to Docs
+## Contributing to Docs
 
-![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-prereqs.jpg)
+See the following to learn more!
 
-### Clone the repo
+* [Contributing Content](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Contributing-Content) to learn how to clone the repo, create branches, or enter updates through GitHub.
+* [Working with Markdown](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Working-with-Markdown) to learn more about creating files, using Markdown formats, adding images, adding navigation, and more. 
 
-1. Fork and clone the repo using Git, GitHub Desktop, or other method.
-1. Create a branch for your work.
-1. Commit updates to your branch and submit a Pull Request (PR). 
-1. Unity developers, writers, and community members will review and provide feedback.
-
-### Write content
-
-Edit existing markdown files or create new files for content: 
-
-* Markdown (.md) content files are in /docs
-* Images (.png) are in /static/img
-* Static downloadable files such as scripts can be saved in /static
-
-See [Working with Markdown](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Working-with-Markdown) to learn more about creating files, using Markdown formats, adding images, adding navigation, and more. 
-
-![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-contribute.jpg)
-
-### Submit PR
-
-Submit a PR for the branch. PRs use a template allowing you to select the type of change, enter the purpose and changes for the PR, and a link or number for an issue/ticket. This helps Unity review and prioritize reviews. 
-
-When complete, all PRs are reviewed, managed, and merged by Unity Technical Writers. We will expand to include maintainers as we grow.
-
-### Labels for PRs and issues 
+## GitHub Labels for PRs and issues 
 
 | Label | Description |
 | -- | -- |
