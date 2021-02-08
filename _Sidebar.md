@@ -2,7 +2,7 @@
 * [Home][home]
 * [Contributing Content][contribute]
 * [Working with Markdown][markdown]
-* [Building Locally](build)
+* [Building Locally][build]
 
 [home]: https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki
 [contribute]: https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Contributing-Content
