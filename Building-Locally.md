@@ -18,6 +18,6 @@ You need to install the following only once to write and build locally:
 1. Serve and run the site, hot reloading as you make changes in the code: `yarn start`.
 1. When done, it automatically opens a webpage at `http://localhost:3000`.
 
-The build process includes a few tests including internal markdown links, source files, and images.
+The build process includes a few tests for internal markdown links, source files, and images.
 
 If you have issues, contact Lori Krell and other Unity writers in the [Discord](http://discord.mlapi.network/) documentation channel.
