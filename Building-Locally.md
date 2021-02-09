@@ -21,11 +21,12 @@ You need to install the following only once to write and build locally. We recom
 
 1. Update your local cloned GitHub repository.
 1. In a command line, change to the directory of the cloned repo.
-1. Install packages: `npm install`.
 1. Build the site: `yarn build`.
 1. Serve and run the site, hot reloading as you make changes in the code: `yarn start`.
 1. When done, it automatically opens a webpage at `http://localhost:3000`.
 
 The build process includes a few tests for internal markdown links, source files, and images.
+
+If you need to install or update packages, use the `npm update` or `npm install` commands.
 
 If you have issues, contact Lori Krell and other Unity writers in the [Discord](http://discord.mlapi.network/) documentation channel.
