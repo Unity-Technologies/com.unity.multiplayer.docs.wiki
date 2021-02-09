@@ -96,6 +96,8 @@ To add code sample blocks, use three ticks and the programming language. Optiona
 
 You can also embed code samples for a file in a public GitHub repo. Use `reference` in the code block with a link to the file. The code sample is embedded using the language with a link to the original file. For example with a JavaScript file: ```js reference. You can use a link to a file embedding the entire file, or embed a range of code lines using `#L` and a line range at the end of the link, such as `#L105-108`.
 
+![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-codesample.png)
+
 ## Admonitions
 
 These are panels including `note`, `tip`, `important`, `caution`, `warning`, and `contribution`. You can add general content, bold, italics, bullets, and code in these panels.
