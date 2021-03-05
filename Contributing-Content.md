@@ -44,8 +44,10 @@ We have three important branches with Jenkins jobs that build to dedicated serve
 Edit existing markdown files or create new files for content: 
 
 * Markdown (.md) content files are in /docs
-* Images (.png) are in /static/img
+* Images (.png, .gif, .jpg) are in /static/img
 * Static downloadable files such as scripts can be saved in /static
+
+>Important: Make sure all file names are lowercase without spaces. This includes markdown, images, and downloaded files.
 
 See [Working with Markdown](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Working-with-Markdown) to learn more about creating files, using Markdown formats, adding images, adding navigation, and more. 
 
