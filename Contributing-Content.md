@@ -20,6 +20,26 @@ If you find an issue on a page, or want to request more information, submit an i
 
 ![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-issue.png)
 
+## Add page using GitHub
+
+If you do not want to clone a repo and work locally, you can add a page or edit directly through GitHub. To add a page:
+
+1. Open the [docs folder](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/tree/master/docs) link. You can select another folder to best add the content, or leave it in /docs. The Unity doc team can help put it in the correct place in your pull request (PR).
+1. Click Add File and select Create New File.
+1. Add a filename.md at the top.
+1. Copy, paste, and fill out the following in the first lines of your Markdown file:
+
+  ```
+  ---
+  id: installation
+  title: Installation
+  ---
+  ```
+
+5. Enter your content! See [Working with Markdown](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Working-with-Markdown) for options and info.
+6. Enter a commit message and a name for your branch at the bottom of the GitHub page (Create a new branch for this commit and start a pull request. option).
+7. Create a PR request for your new branch. The Unity doc team will review, get your file in the navigation, and much more!
+
 ## Clone the repo
 
 ![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-prereqs.jpg)
