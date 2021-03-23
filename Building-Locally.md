@@ -27,6 +27,6 @@ You need to install the following only once to write and build locally. We recom
 
 The build process includes a few tests for internal markdown links, source files, and images.
 
-If you need to install or update packages, use the `npm update` or `npm install` commands.
+If you need to install or update packages, use the `yarn install` (installs packages) and `yarn upgrade` (updates packages) commands.
 
-If you have issues, contact Lori Krell and other Unity writers in the [Discord](http://discord.mlapi.network/) documentation channel.
+If you have issues, contact Unity writers in the [Discord](http://discord.mlapi.network/) documentation channel.
