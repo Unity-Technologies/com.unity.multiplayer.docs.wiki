@@ -12,6 +12,7 @@ Join the [MLAPI Discord](http://discord.mlapi.network/) and post in the **Docume
 
 See the following to learn more!
 
+* Always cut from the **MASTER** branch. The Unity Doc team uses other branches and servers for testing and previewing your work.
 * [Contributing Content](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Contributing-Content) to learn how to clone the repo, create branches, or enter updates through GitHub.
 * [Working with Markdown](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Working-with-Markdown) to learn more about creating files, using Markdown formats, adding images, adding navigation, and more. 
 
