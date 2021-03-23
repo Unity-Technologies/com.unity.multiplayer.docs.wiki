@@ -45,7 +45,7 @@ If you do not want to clone a repo and work locally, you can add a page or edit 
 ![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-prereqs.jpg)
 
 1. Fork and clone the repo using Git, GitHub Desktop, or other method.
-1. Create a branch for your work.
+1. Create a branch from **MASTER** for your work.
 1. Commit updates to your branch and submit a Pull Request (PR). 
 1. Unity developers, writers, and community members will review and provide feedback.
 
