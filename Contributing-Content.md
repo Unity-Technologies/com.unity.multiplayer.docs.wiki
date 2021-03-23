@@ -51,13 +51,7 @@ If you do not want to clone a repo and work locally, you can add a page or edit 
 
 ### Docs Branching Strategy
 
-We have three important branches with Jenkins jobs that build to dedicated servers depending on the work and process.
-
-| Branch | Usage | Unity Docs |
-| -- | -- | -- |
-| `master` | Always cut branches from Master, the source of truth. You must submit a Pull Request (PR) to have work considered for merging to the site. | Unity Docs manages all PR merges. Please *do not* merge approved PRs. We will handle it! |
-| `staging` | This prerelease branch will have content in a PR and ready for review/merge to the repo. We heavily test this branch strictly for prerelease for production. In-progress, development content should not be merged to this branch. | Unity Docs manages merges and maintaining the branch. Do not merge to this branch without a PR or completed reviews. |
-| `sandbox` | Development branch for testing and previewing content and doc site features that are in-progress and experimental. | Unity Docs keeps this updated from master and can push branches to it for previews. |
+Always branch from **MASTER**. The Unity Doc team uses two other branches with servers to test your work and provide previews. 
 
 ## Write content
 
