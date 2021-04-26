@@ -1,6 +1,6 @@
 Learn more about editing and submitting content through the GitHub website or through a cloned repo.
 
-> Coming soon! Versioning (April 2021)
+> **Coming soon! Versioning (April 2021)**
 > We are actively adding versioning to the documentation site. This will affect where you add and update documentation. More information will be published to guide your contributions and answer questions. 
 
 ## Edit a page from website
