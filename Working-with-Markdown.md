@@ -2,6 +2,10 @@ This guide gives a tour of files, Markdown conventions, and more to contribute.
 
 > **Coming soon! Versioning** (April 2021) Versioning updates the doc repo with new folder structures and locations for content. We are actively working on this, and will update the wiki with the changes.
 
+The easiest way to work with Markdown is a **template**. We have a general Markdown Template as a guide: [generated output](https://docs-multiplayer.unity3d.com/docs/template) and sample [Markdown code](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/docs/template.md). 
+
+> **Coming Soon! Templates for content** (April 2021) Use quick templates to start a general page or a tutorial for Learn. We're working to make submissions easier.
+
 # Tools
 
 We use the following tools:
@@ -24,18 +28,7 @@ Learn more about the doc site structure:
 1. Open your editor and the files for the GitHub repo. You should see your branch name in the bottom bar.
 1. Locate the docs folder. You can add your file in the main docs folder or select an existing folder that best represents content. For example, we may have content moved into a folder structure per feature/product. 
 1. Add a name file to the folder with a `name.md`. This will create an empty markdown file.
-
-## Template
-
-The Template is a great way to see the [generated Markdown](https://docs-multiplayer.unity3d.com/docs/template), and see this file for the [code Markdown](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/docs/template.md). 
-
-> **Coming Soon! Templates for content** (April 2021) Use quick templates to start a general page or a tutorial for Learn. We're working to make submissions easier.
-
-# Formatting Markdown
-
-Use H2 through H5 for headings. H1 is used for the page title.
-Use * for bullets.
-Use 1. for all numbered lists. Generation will automatically generate the numbered list.
+1. Add frontmatter. This sets the name of the page, the id used for navigation, and additional metadata as needed. See Frontmatter below.
 
 ## Frontmatter
 
@@ -51,7 +44,7 @@ title: Installation
 | Field | Description |
 | -- | -- |
 | `id:` | Quick name for topics, used for linking into side navigation (sidebars.js file) |
-| `title:` | Name of the page, displays as the H1 on the generated page. |
+| `title:` | Page name, displays as the H1 on the generated page. |
 
 You can also use the following fields as needed:
 
@@ -61,6 +54,12 @@ You can also use the following fields as needed:
 | `description:` | Metadata description for the page for search engines. By default, search engines will pull the first X amount of words if a description is not included. |
 | `sidebar_label:` | Shorter name for the side nav for the page, if the title is very long this can help for viewing and formatting |
 | `hide_table_of_contents:` | Great option to use for a page without headings, like a table of features or landing for other content |
+
+# Formatting Markdown
+
+Use H2 through H5 for headings. H1 is used for the page title.
+Use * for bullets.
+Use 1. for all numbered lists. Generation will automatically generate the numbered list.
 
 ## Lists
 
@@ -147,12 +146,20 @@ import Mermaid from '@theme/Mermaid';
 
 # Adding to Sidebar Navigation
 
-This can be a bit complicated. The Unity tech writing team can help! We can add new content to the navigation through your PRs, asking you for information and recommendations as needed.
+> **Doc Team will help!** This can be a bit complicated. The Unity tech writing team can help! We can add new content to the navigation through your PRs, asking you for information and recommendations as needed.
+
+> Versioning: These instructions will greatly change with versioning.
 
 1. Determine where in the list of files you want to have the page display. Also decide if this is a single link outside of a section, or start of a new section, etc.
 1. Open `sidebars.js` in the root.
 1. To add a page into an existing section, locate in the navigation where you want to add the page. Pages include a folder and id.
 1. For this example, you may want to add an introduction to Advanced Topics. You would add it to the top of that section. Add a new line, add the directory name (advanced-topics) and topic id (introduction), matching this formatting. See the following example:
+
+Example:
+
+* The `type` is best to put `doc` for a Markdown page.
+* The `id` is the folder in /docs, ending with the frontmatter `id`. For example: in the folder advanced-topics you will find a file with the id message-encryption. This also becomes the canonical URL.
+* The title of the page is controlled in the Markdown file, not the sidebars file.
 
 ```
 {
@@ -191,7 +198,7 @@ For this example, we add a Tutorials section with two new tutorials after Advanc
       "items": [
         {
           "type": "doc",
-          "id": "tutorials/multipie"
+          "id": "tutorials/awesome-feature"
         },
         {
           "type": "doc",
