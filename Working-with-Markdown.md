@@ -1,5 +1,7 @@
 This guide gives a tour of files, Markdown conventions, and more to contribute.
 
+> **Coming soon! Versioning** (April 2021) Versioning updates the doc repo with new folder structures and locations for content. We are actively working on this, and will update the wiki with the changes.
+
 # Tools
 
 We use the following tools:
