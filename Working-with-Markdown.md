@@ -25,7 +25,9 @@ Learn more about the doc site structure:
 
 ## Template
 
-See [template.md](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/docs/template.md) for example Markdown, conventions, and more! You can view how this page looks when building locally at localhost:3000/docs/template/
+The Template is a great way to see the [generated Markdown](https://docs-multiplayer.unity3d.com/docs/template), and see this file for the [code Markdown](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/docs/template.md). 
+
+> **Coming Soon! Templates for content** (April 2021) Use quick templates to start a general page or a tutorial for Learn. We're working to make submissions easier.
 
 # Formatting Markdown
 
