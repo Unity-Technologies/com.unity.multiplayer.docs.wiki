@@ -1,7 +1,5 @@
 This guide gives a tour of files, Markdown conventions, and more to contribute.
 
-> **Coming soon! Versioning** (April 2021) Versioning updates the doc repo with new folder structures and locations for content. We are actively working on this, and will update the wiki with the changes.
-
 The easiest way to work with Markdown is a **template**. We have a general Markdown Template as a guide: [generated output](https://docs-multiplayer.unity3d.com/docs/template) and sample [Markdown code](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/docs/template.md). 
 
 > **Coming Soon! Templates for content** (April 2021) Use quick templates to start a general page or a tutorial for Learn. We're working to make submissions easier.
@@ -10,18 +8,25 @@ The easiest way to work with Markdown is a **template**. We have a general Markd
 
 We use the following tools:
 
-* The documentation site uses [Docusaurus V2](https://v2.docusaurus.io/docs), built on React, Remark, NodeJS, and various other tech. See package.json for full plugin details.
-* Search will use Algolia.
-* Admonitions (notes, warnings, etc) are formatted using Remark-Admonitions.
+* The documentation site uses [Docusaurus V2](https://v2.docusaurus.io/docs), built on React, Remark, NodeJS, and various other tech.
+* Search uses Algolia.
 
-The Unity documentation team can respond to requests for custom panels, page layouts, styles, plugins, and more. Open a [feature request](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/issues/new?assignees=&labels=&template=feature_request.md&title=) with details.
+We can respond to requests for custom panels, page layouts, styles, plugins, and more. Open a [feature request](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/issues/new?assignees=&labels=&template=feature_request.md&title=) or ask on Discord #documentation channel.
+
+## Templates - Making life easier! 
+
+Need a quick and easy way to write? Just copy the markdown content from [this template file](https://raw.githubusercontent.com/Unity-Technologies/com.unity.multiplayer.docs/master/reference/templates/markdown.md). 
+
+Paste it into a new file, and write! 
+
+All previews of templates are [on the site](https://docs-multiplayer.unity3d.com/reference/template).
 
 # About Doc Files
 
 Learn more about the doc site structure:
 
-* All Markdown (.md) files are saved in _/docs_. Content files may be saved to specific folders per group, feature, etc.
-* All images files (.png) are saved in _/static/img_ and included in markdown using this format: `![alt text](/img/filename.png)`
+* All Markdown (.md) files are saved in the folder based on [versioning](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/About-Versioning).
+* All general images files (.png) are saved in _/static/img_ and included in markdown using this format: `![alt text](/img/filename.png)` If you have a screenshot or image for a specific version, add the image in that _versioned_docs_ folder.
 
 # Creating Markdown Files
 
