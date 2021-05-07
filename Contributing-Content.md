@@ -1,11 +1,8 @@
 Learn more about editing and submitting content through the GitHub website or through a cloned repo.
 
-> **Coming soon! Versioning (April 2021)**
-> We are actively adding versioning to the documentation site. This will affect where you add and update documentation. More information will be published to guide your contributions and answer questions. 
-
 ## Edit a page from website
 
-On each webpage, you can select a link to edit the page:
+On each webpage, you can select a link to edit the page. This link will open the correct page to edit, including versioned content!
 
 1. On a page you find an error, click the **Edit this page** link found at the bottom. The markdown file opens in GitHub.
 2. Make your edits to the file.
@@ -19,7 +16,7 @@ On each webpage, you can select a link to edit the page:
 
 ## Submit an issue
 
-If you find an issue on a page, or want to request more information, submit an issue. You can enter issues [through GitHub](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/issues/new/choose) or directly as feedback per page using the **Log an issue** link found at the bottom.
+If you find an issue on a page, or want to request more information, submit an issue. You can enter issues [through GitHub](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/issues/new/choose) or directly as feedback per page using the **Log an issue** link found at the bottom. This also will note the version!
 
 ![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-issue.png)
 
@@ -27,8 +24,14 @@ If you find an issue on a page, or want to request more information, submit an i
 
 If you do not want to clone a repo and work locally, you can add a page or edit directly through GitHub. To add a page:
 
-1. Open the [docs folder](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/tree/master/docs) link. You can select another folder to best add the content, or leave it in /docs. The Unity doc team can help put it in the correct place in your pull request (PR).
-1. Click Add File and select Create New File.
+1. Open the correct folder depending on the docs and version. The Unity doc team can help put it in the correct place in your pull request (PR).
+
+    * In development/Next release of docs: Use the [docs folder](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/tree/master/docs). 
+    * Older version of docs: Open a product version folder located in [this folder](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/tree/master/versioned_docs).
+    * Release Notes: All release notes go in the [releases folder](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/tree/master/releases)
+    * References: Doc templates, licenses, general references can go in the [references folder](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/tree/master/reference)
+
+2. Click **Add File** and select **Create New File**.
 1. Add a filename.md at the top.
 1. Copy, paste, and fill out the following in the first lines of your Markdown file:
 
@@ -56,7 +59,9 @@ If you do not want to clone a repo and work locally, you can add a page or edit 
 
 Always branch from **MASTER**. The Unity Doc team uses two other branches with servers to test your work and provide previews. 
 
-## Write content
+Versions of content are based in FOLDERS not in BRANCHES. See [About Versioning](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/About-Versioning).
+
+## Write content and Templates
 
 Edit existing markdown files or create new files for content: 
 
@@ -64,17 +69,19 @@ Edit existing markdown files or create new files for content:
 * Images (.png, .gif, .jpg) are in /static/img
 * Static downloadable files such as scripts can be saved in /static
 
+🌟 **TEMPLATES:** Need a quick and easy way to write? Just copy the markdown content from [this template file](https://raw.githubusercontent.com/Unity-Technologies/com.unity.multiplayer.docs/master/reference/templates/markdown.md). Paste it into a new file, and write! All previews of templates are [on the site](https://docs-multiplayer.unity3d.com/reference/template).
+
 >Important: Make sure all file names are lowercase without spaces. This includes markdown, images, and downloaded files.
 
 See [Working with Markdown](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/wiki/Working-with-Markdown) to learn more about creating files, using Markdown formats, adding images, adding navigation, and more. 
-
-![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-contribute.jpg)
 
 ## Submit PR
 
 Submit a PR for the branch. PRs use a template allowing you to select the type of change, enter the purpose and changes for the PR, and a link or number for an issue/ticket. This helps Unity review and prioritize reviews. 
 
 When complete, all PRs are reviewed, managed, and merged by Unity Technical Writers. We will expand to include maintainers as we grow.
+
+![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-contribute.jpg)
 
 ### Labels for PRs and issues 
 
