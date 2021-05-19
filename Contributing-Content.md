@@ -84,8 +84,7 @@ When complete, all PRs are reviewed, managed, and merged by Unity Technical Writ
 ![](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/static/img/wiki-contribute.jpg)
 
 ### Labels for PRs and issues 
-
-[Full list of labels.](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/labels)
+We'll add labels to your PRs to help get them reviewed and merged quickly as possible! Here's a guide and a link to the [full list of labels.](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/labels)
 
 | Label | Description |
 | -- | -- |
