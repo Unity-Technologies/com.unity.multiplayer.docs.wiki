@@ -4,7 +4,7 @@ This repository provides documentation source code, including guides, glossary, 
 
 ## Contacting Unity Docs
 
-Join the [MLAPI Discord](http://discord.mlapi.network/) and post in the **Documentation** channel. We can answer questions, review content, and help with [requests for documentation (RFD)](https://github.com/Unity-Technologies/com.unity.multiplayer.rfds).
+Join the [Netcode for GameObjects Discord]( https://discord.com/invite/unity-multiplayer-network) and post in the **Documentation** channel. We can answer questions, review content, and help with [requests for documentation (RFD)](https://github.com/Unity-Technologies/com.unity.multiplayer.rfds).
 
 **Have feedback on a page?** Enter an issue through GitHub or from webpages (located at the bottom of each page).
 
