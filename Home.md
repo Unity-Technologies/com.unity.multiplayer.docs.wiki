@@ -1,3 +1,6 @@
+> **Note**: This content is not actively maintained. If you'd like us to maintain these guides, let us know by opening an issue.
+
+
 Welcome to the Multiplayer Technology Contributor Guide!
 
 This repository provides documentation source code, including guides, glossary, tutorials, code samples, and more. Content is Open Source, allowing you to contribute documentation, FAQs, and tutorials with Unity writers and developers. The contribution wiki will expand as we grow!
