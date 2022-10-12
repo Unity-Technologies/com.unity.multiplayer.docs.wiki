@@ -1,3 +1,5 @@
+> **Note**: This content is not actively maintained. If you'd like us to maintain these guides, let us know by opening an issue.
+
 We provide versioned documentation to give you the correct information, guides, and tutorials for each supported and released version of Multiplayer Networking packages. Our documentation tool Docusaurus provides fantastic support for multiple products with multiple versions.
 
 You will need to know some of this information when contributing to the doc site. But we promise, it's easy!
