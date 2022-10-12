@@ -1,3 +1,5 @@
+> **Note**: This content is not actively maintained. If you'd like us to maintain these guides, let us know by opening an issue.
+
 We use [Docusaurus v2](https://v2.docusaurus.io/docs/) for our documentation site. All tools you need are part of the repository. 
 
 ## Docusaurus on Mac
