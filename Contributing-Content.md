@@ -1,3 +1,5 @@
+> **Note**: This content is not actively maintained. If you'd like us to maintain these guides, let us know by opening an issue.
+
 Notice content missing and want to add more? Find an issue with typos or a code sample? Did you know you could edit and add pages using the GitHub website or by cloning the repo and submitting a PR? 
 
 Here's how!
