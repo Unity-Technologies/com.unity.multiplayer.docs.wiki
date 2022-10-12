@@ -1,3 +1,5 @@
+> **Note**: This content is not actively maintained. If you'd like us to maintain these guides, let us know by opening an issue.
+
 This guide gives a tour of files, Markdown conventions, and more to contribute.
 
 The easiest way to work with Markdown is a **template**. We have a general Markdown Template as a guide: [generated output](https://docs-multiplayer.unity3d.com/docs/template) and sample [Markdown code](https://github.com/Unity-Technologies/com.unity.multiplayer.docs/blob/master/docs/template.md). 
